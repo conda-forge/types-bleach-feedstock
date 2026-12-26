@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "6.4.0.20261223"
+  version: "6.4.0.20261226"
 
 package:
   name: types-bleach
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/t/types-bleach/types_bleach-${{ version }}.tar.gz
-  sha256: 4b1a720ffe6f18eccbe3803726589105031b2516b457ae8d17a556a68f2127fe
+  sha256: 6dc67d2ddcb7f43cba7fa36ad275b8fee8cc517f57a24da3d11b2f98bdd208ad
 
 build:
   number: 0
